@@ -27,6 +27,9 @@ The dashboard provides a clear overview of business performance across different
 - Data Analysis
 - Data Visualization
 
+## Dashboard Preview
+
+![Sales & Revenue Analysis Dashboard](Sales_Revenue_Dashboard.png)
 ## Key Performance Indicators (KPIs)
 
 The dashboard highlights the following business metrics:
@@ -97,9 +100,6 @@ Sales-Revenue-Analysis-Excel-Dashboard/
 └── README.md
 ```
 
-## 📸 Dashboard Preview
-
-![Sales & Revenue Analysis Dashboard](Sales_Revenue_Dashboard.png)
 ## How to Use This Project
 
 1. Download or clone this repository.
@@ -129,4 +129,4 @@ Successfully developed an interactive Excel dashboard to analyze sales performan
 
 **R. Sai Kruthika**
 
-⭐ If you find this project useful, feel free to explore the repository!
+
