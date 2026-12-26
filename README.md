@@ -97,6 +97,9 @@ Sales-Revenue-Analysis-Excel-Dashboard/
 └── README.md
 ```
 
+## 📸 Dashboard Preview
+
+![Sales & Revenue Analysis Dashboard](Sales_Revenue_Dashboard.png)
 ## How to Use This Project
 
 1. Download or clone this repository.
